@@ -143,7 +143,7 @@
     "happy-dom": "^20.0.11",
     "jsdom": "^27.4.0",
     "pdf-lib": "^1.17.1",
-    "rollup-plugin-visualizer": "^6.0.5",
+    "rollup-plugin-visualizer": "^7.0.1",
     "sharp": "^0.34.3",
     "tailwindcss": "^3.4.17",
     "terser": "^5.44.0",
