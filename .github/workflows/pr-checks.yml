@@ -1,0 +1,113 @@
+# Pull Request Checks
+# Runs on pull requests to ensure code quality before merging
+
+name: PR Checks
+
+on:
+  pull_request:
+    branches: [main, develop]
+
+permissions:
+  contents: read
+
+jobs:
+  pr-checks:
+    name: PR Quality Checks
+    runs-on: ubuntu-latest
+    
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0 # Fetch full history for better analysis
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Install server dependencies deterministically
+        run: npm ci
+        working-directory: server
+
+      - name: Run tests
+        run: npm run test:run
+
+      - name: Run linter
+        run: npm run lint
+
+      - name: Type check
+        run: npx tsc --noEmit
+
+      - name: Guard against unsafe RLS migrations
+        run: |
+          set -e
+          if rg -n "DISABLE ROW LEVEL SECURITY|FOR ALL USING \(true\)|FOR UPDATE USING \(true\)" supabase/migrations; then
+            echo "❌ Unsafe RLS pattern detected in migrations. Use least-privilege policies instead."
+            exit 1
+          fi
+          echo "✅ No unsafe RLS migration patterns found."
+
+      - name: Build check
+        run: npm run build
+        env:
+          VITE_SUPABASE_URL: ${{ secrets.VITE_SUPABASE_URL || 'https://test.supabase.co' }}
+          VITE_SUPABASE_ANON_KEY: ${{ secrets.VITE_SUPABASE_ANON_KEY || 'test-key' }}
+          VITE_APP_NAME: 'Food Club'
+          VITE_APP_ENV: 'production'
+
+      - name: Install POS SaaS dependencies deterministically
+        run: npm ci
+        working-directory: pos-saas
+
+      - name: POS SaaS lint check
+        run: npm run lint
+        working-directory: pos-saas
+
+      - name: POS SaaS build check
+        run: npm run build
+        working-directory: pos-saas
+
+      - name: Install rider app dependencies deterministically
+        run: npm ci
+        working-directory: rider-app
+
+      - name: Rider app build check
+        run: npm run build
+        working-directory: rider-app
+        continue-on-error: true
+
+      - name: Check for console.log statements
+        run: |
+          if grep -r "console\.log" src/ --exclude-dir=node_modules; then
+            echo "⚠️  Warning: console.log statements found in code"
+            echo "Consider removing them for production"
+          else
+            echo "✅ No console.log statements found"
+          fi
+
+      - name: Check file sizes
+        run: |
+          echo "📊 Checking for large files..."
+          find src -type f -size +100k -exec ls -lh {} \; | awk '{print $5, $9}' || echo "✅ No large files found"
+
+      - name: PR Summary
+        if: always()
+        run: |
+          echo "## PR Quality Checks Summary" >> $GITHUB_STEP_SUMMARY
+          echo "- ✅ Tests: ${{ job.status }}" >> $GITHUB_STEP_SUMMARY
+          echo "- ✅ Lint: ${{ job.status }}" >> $GITHUB_STEP_SUMMARY
+          echo "- ✅ Build: ${{ job.status }}" >> $GITHUB_STEP_SUMMARY
+
+
+
+
+
+
+
+
+

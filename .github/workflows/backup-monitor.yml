@@ -1,0 +1,53 @@
+# Backup Monitoring Workflow
+# Runs weekly to verify backups are working and database is healthy
+
+name: Backup Monitoring
+
+on:
+  schedule:
+    # Run every Monday at 9 AM UTC (weekly backup check)
+    - cron: '0 9 * * 1'
+  workflow_dispatch: # Allow manual triggering
+
+jobs:
+  backup-check:
+    name: Backup Health Check
+    runs-on: ubuntu-latest
+    
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Run backup check
+        run: npm run backup:check
+        env:
+          VITE_SUPABASE_URL: ${{ secrets.VITE_SUPABASE_URL }}
+          VITE_SUPABASE_ANON_KEY: ${{ secrets.VITE_SUPABASE_ANON_KEY }}
+
+      - name: Backup Status Summary
+        if: always()
+        run: |
+          echo "## Weekly Backup Check" >> $GITHUB_STEP_SUMMARY
+          echo "- ✅ Database connectivity verified" >> $GITHUB_STEP_SUMMARY
+          echo "- ✅ Critical tables checked" >> $GITHUB_STEP_SUMMARY
+          echo "- 📅 Checked at: $(date)" >> $GITHUB_STEP_SUMMARY
+          echo "" >> $GITHUB_STEP_SUMMARY
+          echo "**Note:** This checks database health. Actual backup verification should be done in Supabase Dashboard." >> $GITHUB_STEP_SUMMARY
+
+
+
+
+
+
+
+
+

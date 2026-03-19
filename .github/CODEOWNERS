@@ -1,0 +1,15 @@
+# Default owners
+* @XAVIERop
+
+# Critical security/payment paths
+/supabase/functions/ @XAVIERop
+/src/services/ @XAVIERop
+/src/hooks/ @XAVIERop
+/server/ @XAVIERop
+
+# CI/CD and operations
+/.github/workflows/ @XAVIERop
+/scripts/ @XAVIERop
+/docs/ @XAVIERop
+
+# Foodclub standalone repo (extracted from MUJFOODCLUB monorepo)

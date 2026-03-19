@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+    <meta http-equiv="Pragma" content="no-cache" />
+    <meta http-equiv="Expires" content="0" />
+    <title>Food Club - MUJ Campus Food Delivery</title>
+    <meta name="description" content="Order food from your favorite cafes at MUJ GHS Hostel. Earn rewards with our QR-based loyalty program." />
+    <meta name="author" content="Food Club" />
+
+    <meta property="og:title" content="Food Club - MUJ Campus Food Delivery" />
+    <meta property="og:description" content="Order food from your favorite cafes at MUJ GHS Hostel. Earn rewards with our QR-based loyalty program." />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="/fav.png" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@foodclub_muj" />
+    <meta name="twitter:image" content="/fav.png" />
+
+    <!-- Preconnect to critical origins for faster loading -->
+    <link rel="preconnect" href="https://www.googletagmanager.com" crossorigin />
+    <link rel="dns-prefetch" href="https://www.google-analytics.com" />
+    <link rel="dns-prefetch" href="https://ik.imagekit.io" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&display=swap" rel="stylesheet">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="/fav.png" />
+    <link rel="shortcut icon" href="/fav.png" />
+    <link rel="apple-touch-icon" href="/fav.png" />
+    
+    <!-- PWA Manifest -->
+    <link rel="manifest" href="/manifest.json" />
+    <meta name="theme-color" content="#000000" />
+    
+    <!-- Google Analytics - deferred to not block initial load -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-RN7PXM0S6G', { page_path: window.location.pathname, send_page_view: true });
+      // Load GA script after page is interactive
+      if ('requestIdleCallback' in window) {
+        requestIdleCallback(function() {
+          var s = document.createElement('script');
+          s.async = true;
+          s.src = 'https://www.googletagmanager.com/gtag/js?id=G-RN7PXM0S6G';
+          document.head.appendChild(s);
+        }, { timeout: 3000 });
+      } else {
+        window.addEventListener('load', function() {
+          setTimeout(function() {
+            var s = document.createElement('script');
+            s.async = true;
+            s.src = 'https://www.googletagmanager.com/gtag/js?id=G-RN7PXM0S6G';
+            document.head.appendChild(s);
+          }, 100);
+        });
+      }
+    </script>
+  </head>
+
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

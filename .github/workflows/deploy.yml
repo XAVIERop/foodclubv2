@@ -1,0 +1,151 @@
+# Deployment Pipeline for Food Club
+# Deploys to Vercel automatically on merge to main
+# Requires manual approval for production deployments
+
+name: Deploy to Production
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch: # Allow manual triggering
+
+permissions:
+  contents: read
+
+concurrency:
+  group: deploy-production
+  cancel-in-progress: true
+
+jobs:
+  # Job 1: Run CI checks first
+  ci-checks:
+    name: Run CI Checks
+    runs-on: ubuntu-latest
+    
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Install server dependencies deterministically
+        run: npm ci
+        working-directory: server
+
+      - name: Run tests
+        run: npm run test:run
+
+      - name: Run linter
+        run: npm run lint
+
+      - name: Build application
+        run: npm run build
+        env:
+          VITE_SUPABASE_URL: ${{ secrets.VITE_SUPABASE_URL }}
+          VITE_SUPABASE_ANON_KEY: ${{ secrets.VITE_SUPABASE_ANON_KEY }}
+          VITE_APP_NAME: 'Food Club'
+          VITE_APP_ENV: 'production'
+
+  # Job 2: Deploy to Vercel (Optional - only if using manual deployment)
+  # Note: If Vercel is connected to GitHub, it will auto-deploy after CI passes
+  deploy:
+    name: Deploy to Vercel
+    runs-on: ubuntu-latest
+    needs: ci-checks
+    if: ${{ secrets.VERCEL_TOKEN != '' }} # Only run if Vercel token is set
+    environment:
+      name: production
+      url: https://mujfoodclub.in
+    
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: 'npm'
+
+      - name: Install Vercel CLI
+        run: npm install --global vercel@50.28.0
+
+      - name: Pull Vercel Environment Information
+        run: vercel pull --yes --environment=production --token=${{ secrets.VERCEL_TOKEN }}
+        env:
+          VERCEL_ORG_ID: ${{ secrets.VERCEL_ORG_ID }}
+          VERCEL_PROJECT_ID: ${{ secrets.VERCEL_PROJECT_ID }}
+
+      - name: Build Project Artifacts
+        run: vercel build --prod --token=${{ secrets.VERCEL_TOKEN }}
+        env:
+          VERCEL_ORG_ID: ${{ secrets.VERCEL_ORG_ID }}
+          VERCEL_PROJECT_ID: ${{ secrets.VERCEL_PROJECT_ID }}
+
+      - name: Deploy Project Artifacts to Vercel
+        run: vercel deploy --prebuilt --prod --token=${{ secrets.VERCEL_TOKEN }}
+        env:
+          VERCEL_ORG_ID: ${{ secrets.VERCEL_ORG_ID }}
+          VERCEL_PROJECT_ID: ${{ secrets.VERCEL_PROJECT_ID }}
+
+      - name: Deployment Summary
+        run: |
+          echo "✅ Deployment completed successfully!"
+          echo "🌐 Production URL: https://mujfoodclub.in"
+          echo "📅 Deployed at: $(date)"
+  
+  # Job 2b: Deployment Notification (if using Vercel auto-deploy)
+  deploy-notification:
+    name: Deployment Notification
+    runs-on: ubuntu-latest
+    needs: ci-checks
+    if: ${{ secrets.VERCEL_TOKEN == '' }} # Only run if NOT using manual deploy
+    environment:
+      name: production
+      url: https://mujfoodclub.in
+    
+    steps:
+      - name: Deployment Notification
+        run: |
+          echo "✅ CI checks passed - Vercel will auto-deploy"
+          echo "🌐 Production URL: https://mujfoodclub.in"
+          echo "📅 CI completed at: $(date)"
+          echo ""
+          echo "Note: If Vercel is connected to GitHub, deployment happens automatically."
+
+  # Job 3: Post-deployment checks (runs after deploy or deploy-notification)
+  post-deploy:
+    name: Post-Deployment Checks
+    runs-on: ubuntu-latest
+    needs: [deploy, deploy-notification]
+    if: always() && (needs.deploy.result == 'success' || needs.deploy-notification.result == 'success' || needs.deploy.result == 'skipped')
+    
+    steps:
+      - name: Wait for deployment
+        run: sleep 30
+
+      - name: Health check
+        run: |
+          response=$(curl -s -o /dev/null -w "%{http_code}" --max-time 20 https://mujfoodclub.in)
+          if [ "$response" -eq 200 ]; then
+            echo "✅ Health check passed - Site is up"
+          else
+            echo "❌ Health check failed with HTTP $response"
+            exit 1
+          fi
+
+      - name: Deployment Summary
+        if: always()
+        run: |
+          echo "## Deployment Summary" >> $GITHUB_STEP_SUMMARY
+          echo "- ✅ CI checks passed" >> $GITHUB_STEP_SUMMARY
+          echo "- 🌐 Production URL: https://mujfoodclub.in" >> $GITHUB_STEP_SUMMARY
+          echo "- 📅 Completed at: $(date)" >> $GITHUB_STEP_SUMMARY
+

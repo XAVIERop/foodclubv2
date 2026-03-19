@@ -1,0 +1,13 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "in.mujfoodclub.app",
+      "sha256_cert_fingerprints": [
+        "D5:AE:25:EE:FB:89:21:00:9A:5A:73:24:C3:B2:58:77:65:35:B2:22:3D:6E:FD:85:BE:95:8B:A1:0D:AF:8B:AB"
+      ]
+    }
+  }
+]
+

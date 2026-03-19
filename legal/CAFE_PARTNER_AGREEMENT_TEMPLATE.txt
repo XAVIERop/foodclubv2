@@ -1,0 +1,918 @@
+================================================================================
+                        CAFE PARTNER AGREEMENT
+================================================================================
+                  PLATTR TECHNOLOGIES LLP ("Company")
+              Platform: FOOD CLUB | GSTIN: 06ABIFP4220G1ZH
+
+                    [CONFIDENTIAL — FOR INTERNAL USE]
+================================================================================
+
+
+This Cafe Partner Agreement ("Agreement") is entered into on this
+______ day of _____________, 20____ ("Effective Date")
+
+BETWEEN:
+
+PLATTR TECHNOLOGIES LLP, a Limited Liability Partnership registered under
+the Limited Liability Partnership Act, 2008, having its registered office at
+_________________________________________________________, Rajasthan, India,
+bearing GSTIN: 06ABIFP4220G1ZH, operating the online food ordering and
+delivery platform under the brand name "FOOD CLUB"
+(hereinafter referred to as "Plattr Technologies" or "Company", which
+expression shall, unless repugnant to the context, include its partners,
+successors, and permitted assigns)
+                                                            — FIRST PARTY
+
+AND:
+
+Name of Cafe/Restaurant: ___________________________________________________
+Proprietor/Partner/Owner Name: _____________________________________________
+Father's/Spouse's Name: ____________________________________________________
+Aadhaar Number: ____________________________________________________________
+PAN Number: ________________________________________________________________
+Address of Cafe: ___________________________________________________________
+            ___________________________________________________________
+            ___________________________________________________________
+Contact Number: ____________________________________________________________
+Email Address: _____________________________________________________________
+FSSAI License Number: ______________________________________________________
+FSSAI License Validity: From ______________ To ______________
+GSTIN (if applicable): _____________________________________________________
+(hereinafter referred to as "Cafe Partner" or "Partner", which expression
+shall, unless repugnant to the context, include its proprietor(s),
+partner(s), successors, and permitted assigns)
+                                                            — SECOND PARTY
+
+
+WHEREAS:
+
+A.  Plattr Technologies operates an online food ordering and delivery
+    platform under the brand name "Food Club" ("Platform") accessible
+    via web application (mujfoodclub.in) and progressive web app (PWA),
+    primarily serving students, faculty, and staff of and around
+    Manipal University Jaipur ("MUJ"), Dehmi Kalan, Jaipur, Rajasthan.
+
+B.  The Cafe Partner operates a food establishment and desires to list its
+    products on the Platform to receive and fulfill orders placed by
+    Platform users ("Customers").
+
+C.  Both parties desire to enter into this Agreement to define the terms
+    and conditions governing their partnership.
+
+NOW, THEREFORE, in consideration of the mutual covenants and agreements
+set forth herein, the parties agree as follows:
+
+
+================================================================================
+                        ARTICLE 1: DEFINITIONS
+================================================================================
+
+1.1  "Commission" means the percentage of the Order Value payable by the
+     Cafe Partner to the Company for facilitating orders through the
+     Platform.
+
+1.2  "Customer" means any individual who places an order through the
+     Platform.
+
+1.3  "Delivery Area" means the geographical area within which the
+     Company provides delivery services, as determined by the Company
+     from time to time.
+
+1.4  "Delivery Partner" means any person or entity engaged by the
+     Company to deliver orders from the Cafe Partner to the Customer.
+
+1.5  "Menu" means the list of food items, beverages, and other products
+     offered by the Cafe Partner through the Platform, including prices,
+     descriptions, and availability.
+
+1.6  "Order" means a request placed by a Customer through the Platform
+     for food items from the Cafe Partner.
+
+1.7  "Order Value" means the total amount payable by the Customer for
+     the food items ordered, inclusive of applicable taxes but exclusive
+     of delivery charges, platform fees, or any discounts borne by
+     the Company.
+
+1.8  "POS Dashboard" means the web-based point-of-sale dashboard provided
+     by the Company to the Cafe Partner for managing orders, menu, and
+     operations.
+
+1.9  "Settlement Period" means the period after which accumulated payments
+     are disbursed to the Cafe Partner, as defined in Article 5.
+
+1.10 "Table Order" means an order placed by a Customer while physically
+     present at the Cafe Partner's premises, using the Platform's QR
+     code-based ordering system.
+
+1.11 "Working Hours" means the hours during which the Cafe Partner has
+     agreed to accept orders through the Platform, as set in the POS
+     Dashboard.
+
+
+================================================================================
+                    ARTICLE 2: SCOPE OF PARTNERSHIP
+================================================================================
+
+2.1  LISTING ON PLATFORM
+     The Company shall list the Cafe Partner's food items on the
+     Platform based on the Menu approved by the Cafe Partner (Annexure A).
+     The Cafe Partner authorizes the Company to display its name, logo,
+     images, menu items, prices, and other relevant information on the
+     Platform.
+
+2.2  ORDER FACILITATION
+     The Company shall facilitate orders between Customers and the Cafe
+     Partner through the Platform. The Cafe Partner shall receive order
+     notifications through the POS Dashboard, push notifications, and/or
+     WhatsApp notifications as configured.
+
+2.3  ORDER TYPES
+     The Cafe Partner may receive the following types of orders through
+     the Platform (as mutually agreed and configured):
+     (a) Delivery Orders — Orders delivered by the Company's Delivery
+         Partners to the Customer's location.
+     (b) Table Orders / Dine-In — Orders placed by Customers physically
+         present at the Cafe Partner's premises via QR code.
+     (c) Takeaway Orders — Orders picked up by the Customer from the
+         Cafe Partner's premises.
+
+2.4  DELIVERY SERVICES
+     For delivery orders, the Company shall arrange delivery through
+     its Delivery Partners. The Cafe Partner shall have the food ready
+     for pickup by the Delivery Partner within the estimated preparation
+     time set in the POS Dashboard.
+
+2.5  INDEPENDENT CONTRACTOR RELATIONSHIP
+     The Cafe Partner is an independent contractor and not an employee,
+     agent, franchisee, or joint venture partner of the Company. This
+     Agreement does not create any employer-employee relationship between
+     the parties.
+
+2.6  NON-EXCLUSIVITY
+     Unless otherwise agreed in writing, this Agreement is non-exclusive.
+     The Cafe Partner may continue to sell through its own channels and
+     other platforms. However, the Cafe Partner agrees not to offer lower
+     prices for the same items on competing food delivery platforms
+     operating in the same delivery area.
+
+
+================================================================================
+                   ARTICLE 3: CAFE PARTNER OBLIGATIONS
+================================================================================
+
+3.1  FOOD QUALITY & SAFETY
+     The Cafe Partner shall:
+     (a) Maintain all applicable food safety and hygiene standards as
+         prescribed by FSSAI (Food Safety and Standards Authority of
+         India) and other regulatory authorities.
+     (b) Hold and maintain a valid FSSAI License/Registration at all
+         times during the term of this Agreement.
+     (c) Ensure that all food items served are fresh, properly prepared,
+         safely packaged, and fit for human consumption.
+     (d) Immediately inform the Company of any food safety incident,
+         contamination, or regulatory action.
+     (e) Use food-grade packaging materials suitable for delivery.
+
+3.2  ORDER MANAGEMENT
+     The Cafe Partner shall:
+     (a) Accept or reject orders within 3 (three) minutes of receiving
+         the notification. Failure to respond shall be treated as
+         auto-rejection.
+     (b) Prepare and have orders ready for pickup within the estimated
+         preparation time displayed on the Platform.
+     (c) Ensure accuracy of orders — correct items, correct quantities,
+         and adherence to any special instructions.
+     (d) Not cancel accepted orders without a valid reason. Excessive
+         cancellations (more than 10% of total orders in any week) may
+         result in temporary suspension or penalties as determined by
+         the Company.
+     (e) Maintain adequate stock of menu items and promptly mark items
+         as "unavailable" on the POS Dashboard when out of stock.
+
+3.3  MENU & PRICING
+     The Cafe Partner shall:
+     (a) Provide an accurate and complete menu with current prices to
+         the Company (Annexure A).
+     (b) Not charge prices on the Platform higher than the prices charged
+         at the Cafe Partner's physical outlet for the same items (MRP
+         parity), unless mutually agreed otherwise.
+     (c) Inform the Company at least 48 (forty-eight) hours in advance
+         of any menu changes, price revisions, or item additions/removals,
+         OR update the same through the POS Dashboard's Menu Organizer.
+     (d) Clearly indicate whether items are vegetarian or non-vegetarian.
+
+3.4  OPERATING HOURS
+     The Cafe Partner shall:
+     (a) Maintain agreed-upon operating hours and keep the POS Dashboard
+         active during those hours.
+     (b) Promptly update the POS Dashboard if temporarily closing or
+         reducing operating hours.
+     (c) Give the Company at least 24 hours' notice for planned
+         closures (holidays, maintenance, etc.).
+
+3.5  PLATFORM USAGE
+     The Cafe Partner shall:
+     (a) Use the POS Dashboard provided by the Company to manage
+         orders, menu, and operations.
+     (b) Ensure that at least one authorized staff member is available
+         to operate the POS Dashboard during working hours.
+     (c) Keep the POS Dashboard device connected to the internet and
+         notifications enabled at all times during working hours.
+     (d) Not share POS Dashboard credentials with unauthorized persons.
+     (e) Not reverse-engineer, copy, or misuse any Platform technology.
+
+3.6  REGULATORY COMPLIANCE
+     The Cafe Partner shall:
+     (a) Maintain all necessary licenses, permits, and registrations
+         required to operate a food business (including but not limited
+         to FSSAI, Municipal Trade License, Fire Safety Certificate).
+     (b) Comply with all applicable laws, rules, and regulations.
+     (c) Be solely responsible for any regulatory non-compliance and
+         shall indemnify the Company against any claims arising
+         therefrom.
+
+3.7  CUSTOMER COMPLAINTS
+     (a) For food quality complaints (taste, freshness, hygiene, wrong
+         items), the Cafe Partner shall be solely responsible and shall
+         cooperate with the Company in resolving such complaints.
+     (b) The Company may, at its discretion, issue refunds to
+         Customers for quality-related complaints and deduct the same
+         from the Cafe Partner's payouts.
+     (c) For delivery-related complaints (late delivery, spillage during
+         transit, wrong delivery), the Company shall be responsible.
+
+
+================================================================================
+                  ARTICLE 4: COMPANY OBLIGATIONS
+================================================================================
+
+4.1  PLATFORM SERVICES
+     The Company shall:
+     (a) List the Cafe Partner on the Platform and make its menu
+         accessible to Customers.
+     (b) Provide the POS Dashboard for order management, menu
+         management, and analytics.
+     (c) Process Customer payments through integrated payment gateways.
+     (d) Provide push notifications, WhatsApp notifications, and other
+         communication tools for order alerts.
+
+4.2  DELIVERY
+     For delivery orders, the Company shall:
+     (a) Arrange Delivery Partners to pick up orders from the Cafe
+         Partner's premises and deliver to Customers.
+     (b) Bear responsibility for delivery-related issues (delays,
+         spillage during transit, wrong delivery).
+     (c) Provide estimated delivery times to Customers.
+
+4.3  MARKETING & PROMOTION
+     The Company may, at its discretion:
+     (a) Promote the Cafe Partner through social media, in-app banners,
+         push notifications, and other marketing channels.
+     (b) Run promotional offers and discounts. Any discount borne by the
+         Cafe Partner shall require prior written consent.
+     (c) Use the Cafe Partner's name, logo, and food images for
+         marketing purposes related to the Platform.
+
+4.4  PAYMENT SETTLEMENT
+     The Company shall disburse payments to the Cafe Partner as per
+     the terms set out in Article 5.
+
+4.5  SUPPORT
+     The Company shall provide reasonable technical support for the
+     POS Dashboard and address Cafe Partner queries in a timely manner.
+
+4.6  DATA SHARING
+     The Company shall provide the Cafe Partner with access to
+     order-related data, analytics, and reports through the POS
+     Dashboard, including order volumes, revenue, popular items,
+     and customer ratings.
+
+
+================================================================================
+              ARTICLE 5: COMMISSION, PRICING & PAYMENTS
+================================================================================
+
+5.1  COMMISSION STRUCTURE
+     The Cafe Partner shall pay the Company a commission of
+     ________% (________ percent) of the Order Value (excluding
+     delivery charges and platform fees charged to the Customer)
+     for each successfully completed order ("Commission").
+
+     Commission breakdown:
+     (a) Delivery Orders:    ________% of Order Value
+     (b) Table/Dine-In:      ________% of Order Value
+     (c) Takeaway Orders:    ________% of Order Value
+
+     The Commission rate may be revised by mutual written consent of
+     both parties with 30 (thirty) days' prior notice.
+
+5.2  GST ON COMMISSION
+     GST shall be applicable on the Commission amount as per prevailing
+     tax laws. The Company shall issue a valid tax invoice for the
+     Commission charged.
+
+5.3  PRICING MODEL
+     (a) For OFF-CAMPUS cafes: All menu prices listed on the Platform
+         shall be GST-EXCLUSIVE. Applicable GST shall be added on top
+         of the listed menu price and charged to the Customer.
+     (b) For GHS/ON-CAMPUS cafes: Pricing model as mutually agreed.
+     (c) The pricing model for the Cafe Partner shall be:
+         [ ] GST-Exclusive (GST added on top of menu prices)
+         [ ] GST-Inclusive (GST included in menu prices)
+         (Tick the applicable option)
+
+5.4  GST COMPLIANCE
+     (a) If the Cafe Partner has a valid GSTIN, the Cafe Partner shall
+         be responsible for its own GST filing and compliance. The Cafe
+         Partner's GSTIN shall be displayed on Customer invoices.
+     (b) If the Cafe Partner does NOT have a GSTIN, the parties agree
+         that Plattr Technologies LLP's GSTIN (06ABIFP4220G1ZH) shall be used
+         on invoices generated for orders from the Cafe Partner. The
+         Cafe Partner acknowledges and consents to this arrangement.
+         Plattr Technologies LLP shall account for the GST collected and file
+         returns accordingly.
+     (c) The Cafe Partner shall promptly inform the Company if it
+         obtains or cancels its GST registration.
+
+     Cafe Partner GST Status (tick one):
+     [ ] Registered — GSTIN: ___________________________________
+     [ ] Unregistered — Consent to use Plattr Technologies LLP's GSTIN
+
+5.5  PAYMENT SETTLEMENT
+     (a) Settlement Period: Payments shall be settled on a
+         [ ] Weekly (every Monday)
+         [ ] Bi-Weekly (1st and 16th of each month)
+         [ ] Monthly (1st of each month)
+         basis, for all orders completed during the preceding period.
+
+     (b) Settlement Amount: The amount payable to the Cafe Partner
+         shall be:
+         Order Value — Commission — Platform Discounts (if borne by
+         Cafe Partner) — Refunds/Adjustments — TDS (if applicable)
+         = Net Payable Amount
+
+     (c) Payment Method: Payments shall be made via bank transfer
+         (NEFT/IMPS/UPI) to the bank account specified by the Cafe
+         Partner in Annexure B.
+
+     (d) Settlement Report: The Company shall provide a detailed
+         settlement report along with each payment, showing all orders,
+         commission deducted, adjustments, and net amount.
+
+     (e) Disputes: Any dispute regarding settlement must be raised
+         within 7 (seven) days of receiving the settlement report.
+         Undisputed amounts shall be deemed accepted.
+
+5.6  TDS (TAX DEDUCTED AT SOURCE)
+     The Company shall deduct TDS on the Commission/payments as
+     applicable under the Income Tax Act, 1961, and issue TDS
+     certificates (Form 16A) to the Cafe Partner.
+
+5.7  CUSTOMER REFUNDS
+     (a) If a refund is issued to a Customer due to food quality issues,
+         wrong items, or missing items attributable to the Cafe Partner,
+         the refund amount shall be deducted from the Cafe Partner's
+         next settlement.
+     (b) If a refund is issued due to delivery issues attributable to
+         the Company, the Company shall bear the refund.
+     (c) The Company shall inform the Cafe Partner of all refunds
+         issued and the reason for each.
+
+5.8  PROMOTIONAL DISCOUNTS
+     (a) Discounts funded by the Company: The Cafe Partner shall
+         receive the full Order Value (before discount) less Commission.
+     (b) Discounts funded by the Cafe Partner: The Cafe Partner shall
+         receive the discounted Order Value less Commission. Such
+         discounts require the Cafe Partner's prior written consent.
+     (c) Shared discounts: As mutually agreed in writing.
+
+
+================================================================================
+                  ARTICLE 6: INTELLECTUAL PROPERTY
+================================================================================
+
+6.1  PLATFORM IP
+     All intellectual property related to the Platform (including but
+     not limited to the website, mobile application, POS Dashboard,
+     software, algorithms, branding, and trademarks) is and shall remain
+     the exclusive property of Plattr Technologies LLP.
+
+6.2  CAFE PARTNER IP
+     All intellectual property related to the Cafe Partner's brand,
+     recipes, logos, and trade names shall remain the property of the
+     Cafe Partner.
+
+6.3  LICENSE TO USE
+     (a) The Cafe Partner grants the Company a non-exclusive,
+         royalty-free license to use the Cafe Partner's name, logo,
+         food images, and other brand materials for the purpose of
+         listing and promoting the Cafe Partner on the Platform.
+     (b) The Company grants the Cafe Partner a non-exclusive,
+         non-transferable, revocable license to use the POS Dashboard
+         during the term of this Agreement.
+
+6.4  REMOVAL
+     Upon termination of this Agreement, each party shall cease to use
+     the other party's intellectual property within 15 (fifteen) days.
+
+
+================================================================================
+                ARTICLE 7: CONFIDENTIALITY & DATA PRIVACY
+================================================================================
+
+7.1  CONFIDENTIAL INFORMATION
+     Each party shall keep confidential all non-public information
+     received from the other party, including but not limited to
+     business plans, financial information, customer data, technology,
+     pricing, and terms of this Agreement.
+
+7.2  CUSTOMER DATA
+     (a) The Company shall own all Customer data collected through
+         the Platform.
+     (b) The Cafe Partner shall receive only such Customer information
+         as is necessary for order fulfillment (name, order details,
+         delivery address, phone number).
+     (c) The Cafe Partner shall NOT use Customer data for any purpose
+         other than order fulfillment, shall NOT share it with third
+         parties, and shall NOT contact Customers directly for marketing
+         or solicitation outside the Platform.
+     (d) The Cafe Partner shall comply with applicable data protection
+         laws, including the Digital Personal Data Protection Act, 2023.
+
+7.3  SURVIVAL
+     Confidentiality obligations shall survive termination of this
+     Agreement for a period of 2 (two) years.
+
+
+================================================================================
+                  ARTICLE 8: LIABILITY & INDEMNIFICATION
+================================================================================
+
+8.1  CAFE PARTNER LIABILITY
+     The Cafe Partner shall be solely liable for:
+     (a) Quality, safety, and hygiene of all food items prepared.
+     (b) Accuracy and completeness of orders.
+     (c) Compliance with FSSAI and all applicable food safety laws.
+     (d) Any food-borne illness, allergic reaction, or health issue
+         arising from consumption of its food items.
+     (e) Any misrepresentation regarding ingredients, allergens, or
+         food preparation methods.
+     (f) Any regulatory fine or penalty imposed due to the Cafe
+         Partner's non-compliance.
+
+8.2  COMPANY LIABILITY
+     The Company shall be liable for:
+     (a) Proper functioning of the Platform and POS Dashboard.
+     (b) Delivery-related issues (delays, spillage, wrong delivery)
+         for delivery orders handled by the Company's Delivery
+         Partners.
+     (c) Secure processing of online payments.
+
+8.3  LIMITATION OF LIABILITY
+     (a) In no event shall the Company's total liability to the Cafe
+         Partner exceed the total Commission received from the Cafe
+         Partner in the 3 (three) months preceding the event giving
+         rise to liability.
+     (b) Neither party shall be liable for indirect, incidental,
+         consequential, or punitive damages.
+
+8.4  INDEMNIFICATION
+     (a) The Cafe Partner shall indemnify and hold harmless Plattr
+         Technologies LLP, its partners, employees, and agents from any claims,
+         damages, losses, or expenses (including legal fees) arising
+         from:
+         (i)   Breach of this Agreement by the Cafe Partner.
+         (ii)  Food quality or safety issues.
+         (iii) Regulatory non-compliance by the Cafe Partner.
+         (iv)  Infringement of any third-party rights by the Cafe
+               Partner.
+
+     (b) The Company shall indemnify and hold harmless the Cafe
+         Partner from any claims arising from:
+         (i)   Platform technology failures causing direct losses.
+         (ii)  Delivery-related damages.
+         (iii) Breach of this Agreement by the Company.
+
+
+================================================================================
+                     ARTICLE 9: TERM & TERMINATION
+================================================================================
+
+9.1  INITIAL TERM
+     This Agreement shall be effective from the Effective Date and shall
+     remain in force for a period of ________ months/year(s)
+     ("Initial Term").
+
+9.2  RENEWAL
+     Upon expiry of the Initial Term, this Agreement shall automatically
+     renew for successive periods of ________ months/year(s) each,
+     unless either party provides written notice of non-renewal at
+     least 30 (thirty) days prior to the expiry of the then-current
+     term.
+
+9.3  TERMINATION BY EITHER PARTY
+     Either party may terminate this Agreement:
+     (a) By providing 30 (thirty) days' written notice to the other
+         party without cause.
+     (b) Immediately upon written notice if the other party commits a
+         material breach that is not cured within 15 (fifteen) days of
+         receiving written notice of such breach.
+
+9.4  TERMINATION BY THE COMPANY
+     The Company may terminate this Agreement immediately upon
+     written notice if:
+     (a) The Cafe Partner's FSSAI license expires and is not renewed
+         within 7 (seven) days.
+     (b) The Cafe Partner receives consistent poor ratings (below 3.0
+         average over any consecutive 30-day period) and fails to
+         improve within 15 days of notice.
+     (c) The Cafe Partner engages in fraudulent activity, including
+         but not limited to order manipulation, price inflation, or
+         misrepresentation.
+     (d) The Cafe Partner repeatedly violates food safety standards.
+     (e) The Cafe Partner ceases business operations.
+
+9.5  TERMINATION BY CAFE PARTNER
+     The Cafe Partner may terminate this Agreement immediately upon
+     written notice if:
+     (a) The Company fails to make payments for 2 (two) consecutive
+         settlement periods without valid reason.
+     (b) The Company ceases operations of the Platform.
+
+9.6  EFFECT OF TERMINATION
+     Upon termination:
+     (a) The Cafe Partner's listing shall be removed from the Platform
+         within 48 (forty-eight) hours.
+     (b) All pending orders at the time of termination shall be
+         fulfilled by the Cafe Partner.
+     (c) the Company shall settle all outstanding payments within
+         15 (fifteen) days of termination, after deducting any amounts
+         owed by the Cafe Partner.
+     (d) The Cafe Partner shall cease using the POS Dashboard and
+         return/delete any Platform-related materials.
+     (e) Clauses relating to confidentiality, liability, indemnification,
+         and dispute resolution shall survive termination.
+
+
+================================================================================
+               ARTICLE 10: FORCE MAJEURE
+================================================================================
+
+10.1 Neither party shall be liable for any delay or failure in
+     performance due to causes beyond its reasonable control, including
+     but not limited to natural disasters, epidemics/pandemics,
+     government actions, war, civil unrest, fire, flood, internet
+     outage, or power failure ("Force Majeure Event").
+
+10.2 The affected party shall notify the other party within 48 (forty-
+     eight) hours of the occurrence of a Force Majeure Event and use
+     reasonable efforts to mitigate its effects.
+
+10.3 If a Force Majeure Event continues for more than 30 (thirty)
+     consecutive days, either party may terminate this Agreement by
+     written notice without liability.
+
+
+================================================================================
+               ARTICLE 11: DISPUTE RESOLUTION
+================================================================================
+
+11.1 AMICABLE RESOLUTION
+     The parties shall first attempt to resolve any dispute arising
+     out of or in connection with this Agreement through good-faith
+     negotiations between senior representatives of both parties.
+
+11.2 MEDIATION
+     If the dispute is not resolved within 15 (fifteen) days of
+     initiating negotiations, the parties shall attempt mediation
+     through a mutually agreed mediator.
+
+11.3 ARBITRATION
+     If mediation fails, the dispute shall be referred to and finally
+     resolved by arbitration in accordance with the Arbitration and
+     Conciliation Act, 1996. The arbitration shall be conducted by a
+     sole arbitrator mutually appointed by the parties, or in the
+     absence of agreement, appointed in accordance with the Act.
+     The seat of arbitration shall be Jaipur, Rajasthan.
+     The language of arbitration shall be English.
+
+11.4 JURISDICTION
+     Subject to the arbitration clause above, the courts of Jaipur,
+     Rajasthan shall have exclusive jurisdiction over any matters
+     arising out of this Agreement.
+
+
+================================================================================
+                  ARTICLE 12: GENERAL PROVISIONS
+================================================================================
+
+12.1 ENTIRE AGREEMENT
+     This Agreement, together with its Annexures, constitutes the
+     entire agreement between the parties and supersedes all prior
+     negotiations, representations, warranties, and understandings.
+
+12.2 AMENDMENTS
+     This Agreement may only be amended by a written document signed
+     by both parties.
+
+12.3 ASSIGNMENT
+     Neither party may assign or transfer this Agreement without the
+     prior written consent of the other party, except that the Company
+     may assign this Agreement to a successor entity in the event
+     of a merger, acquisition, or sale of substantially all assets.
+
+12.4 NOTICES
+     All notices under this Agreement shall be in writing and shall
+     be sent via email (with read receipt) or registered post to the
+     addresses specified in this Agreement.
+
+     To Plattr Technologies LLP:
+     Email: ___________________________________________________
+     Address: _________________________________________________
+
+     To Cafe Partner:
+     Email: ___________________________________________________
+     Address: _________________________________________________
+
+12.5 WAIVER
+     The failure of either party to enforce any provision shall not
+     constitute a waiver of that party's right to subsequently enforce
+     that or any other provision.
+
+12.6 SEVERABILITY
+     If any provision of this Agreement is found to be invalid or
+     unenforceable, the remaining provisions shall continue in full
+     force and effect.
+
+12.7 RELATIONSHIP
+     Nothing in this Agreement shall be construed as creating a
+     partnership, joint venture, agency, or employment relationship.
+
+12.8 GOVERNING LAW
+     This Agreement shall be governed by and construed in accordance
+     with the laws of India.
+
+
+================================================================================
+                         SIGNATURES
+================================================================================
+
+
+FOR PLATTR TECHNOLOGIES LLP:
+
+Name:       ___________________________________
+Designation: ___________________________________
+Signature:  ___________________________________
+Date:       ___________________________________
+Place:      ___________________________________
+
+
+
+FOR CAFE PARTNER:
+
+Name:       ___________________________________
+Designation: ___________________________________
+Signature:  ___________________________________
+Date:       ___________________________________
+Place:      ___________________________________
+
+
+
+WITNESS 1:
+
+Name:       ___________________________________
+Address:    ___________________________________
+Signature:  ___________________________________
+Date:       ___________________________________
+
+
+
+WITNESS 2:
+
+Name:       ___________________________________
+Address:    ___________________________________
+Signature:  ___________________________________
+Date:       ___________________________________
+
+
+
+================================================================================
+                     ANNEXURE A: MENU AUTHORIZATION
+================================================================================
+
+The Cafe Partner hereby authorizes the Company to list the following
+menu items on the Platform at the prices specified below.
+
+Cafe Name: _______________________________________________
+Date: _______________________________________________
+
++-----+-----------------------------+----------+-----------+----------+
+| S.No| Item Name                   | Category | Price (₹) | Veg/     |
+|     |                             |          | (excl GST)| Non-Veg  |
++-----+-----------------------------+----------+-----------+----------+
+|  1  |                             |          |           |          |
++-----+-----------------------------+----------+-----------+----------+
+|  2  |                             |          |           |          |
++-----+-----------------------------+----------+-----------+----------+
+|  3  |                             |          |           |          |
++-----+-----------------------------+----------+-----------+----------+
+|  4  |                             |          |           |          |
++-----+-----------------------------+----------+-----------+----------+
+|  5  |                             |          |           |          |
++-----+-----------------------------+----------+-----------+----------+
+|  6  |                             |          |           |          |
++-----+-----------------------------+----------+-----------+----------+
+|  7  |                             |          |           |          |
++-----+-----------------------------+----------+-----------+----------+
+|  8  |                             |          |           |          |
++-----+-----------------------------+----------+-----------+----------+
+|  9  |                             |          |           |          |
++-----+-----------------------------+----------+-----------+----------+
+| 10  |                             |          |           |          |
++-----+-----------------------------+----------+-----------+----------+
+
+(Attach additional sheets if the menu has more than 10 items)
+
+GST Rate applicable: [ ] 5%   [ ] 12%   [ ] 18%   [ ] Other: _____%
+
+Note: Prices listed here are the BASE prices. For GST-exclusive cafes,
+GST will be added on top and charged to the Customer.
+
+The Cafe Partner confirms that these prices are not higher than the
+prices charged at the physical outlet.
+
+
+Cafe Partner Signature: ___________________________________
+Date: ___________________________________
+
+
+
+================================================================================
+              ANNEXURE B: BANK ACCOUNT DETAILS FOR SETTLEMENT
+================================================================================
+
+Account Holder Name:     ___________________________________________________
+Bank Name:               ___________________________________________________
+Branch Name:             ___________________________________________________
+Account Number:          ___________________________________________________
+IFSC Code:               ___________________________________________________
+Account Type:            [ ] Current   [ ] Savings
+UPI ID (optional):       ___________________________________________________
+
+Attached: [ ] Cancelled Cheque    [ ] Bank Statement (first page)
+          [ ] Passbook Copy
+
+I hereby confirm that the above bank account details are correct and
+authorize Plattr Technologies LLP to transfer settlement amounts to this account.
+
+
+Account Holder Signature: ___________________________________
+Date: ___________________________________
+
+
+
+================================================================================
+                ANNEXURE C: GST DECLARATION & CONSENT
+================================================================================
+
+
+OPTION A — FOR GST-REGISTERED CAFE PARTNERS:
+
+I, _________________________________ (Name), proprietor/partner of
+_________________________________ (Cafe Name), hereby declare that:
+
+1. My food establishment is registered under the Goods and Services Tax
+   Act, and my GSTIN is: ___________________________________
+
+2. I shall be responsible for filing my own GST returns and compliance.
+
+3. I authorize the Company to display my GSTIN on invoices generated
+   for orders placed through the Platform.
+
+4. I shall promptly inform the Company of any change in my GST
+   registration status.
+
+Signature: ___________________________________
+Date: ___________________________________
+
+
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+
+OPTION B — FOR NON-GST-REGISTERED CAFE PARTNERS:
+
+I, _________________________________ (Name), proprietor/partner of
+_________________________________ (Cafe Name), hereby declare and consent:
+
+1. My food establishment is currently NOT registered under the Goods and
+   Services Tax Act.
+
+2. I understand and consent that Plattr Technologies LLP (GSTIN: 06ABIFP4220G1ZH)
+   shall use its own GSTIN on invoices generated for orders placed by
+   Customers through the Platform for my food items.
+
+3. I understand that the Company shall collect, account for, and remit
+   the applicable GST on such orders.
+
+4. I shall promptly inform the Company if I obtain GST registration
+   in the future.
+
+5. I understand that the pricing of my menu items on the Platform shall
+   be GST-exclusive, and GST shall be added on top and charged to the
+   Customer.
+
+Signature: ___________________________________
+Date: ___________________________________
+
+
+
+================================================================================
+                ANNEXURE D: FSSAI LICENSE COPY
+================================================================================
+
+[ ] FSSAI License / Registration Certificate attached herewith
+
+FSSAI License Number: ___________________________________
+Valid From: ___________________________________
+Valid Until: ___________________________________
+
+The Cafe Partner undertakes to renew the FSSAI License before expiry and
+provide a copy of the renewed license to the Company within 7 (seven)
+days of renewal.
+
+
+
+================================================================================
+              ANNEXURE E: IDENTITY & BUSINESS DOCUMENTS
+================================================================================
+
+Documents submitted by the Cafe Partner:
+
+[ ] Aadhaar Card (copy) of Proprietor/Partner
+[ ] PAN Card (copy) of Proprietor/Partner
+[ ] PAN Card (copy) of Business (if applicable)
+[ ] Shop & Establishment License / Trade License (if applicable)
+[ ] Cancelled Cheque / Bank Statement
+[ ] FSSAI License/Registration (Annexure D)
+[ ] GST Registration Certificate (if applicable)
+[ ] Food/Restaurant Photos for Platform listing
+[ ] Cafe Logo (high resolution)
+[ ] Menu Card / Price List
+
+
+
+================================================================================
+                    ONBOARDING CHECKLIST
+             (For Food Club / Plattr Technologies Internal Use Only)
+================================================================================
+
+Cafe Name: ___________________________________
+Onboarding Date: ___________________________________
+Onboarded By: ___________________________________
+
+PRE-ONBOARDING:
+[ ] Initial meeting / cafe visit completed
+[ ] Commission rate agreed: ________%
+[ ] Settlement period agreed: ________
+[ ] Pricing model confirmed: [ ] GST-Exclusive [ ] GST-Inclusive
+
+DOCUMENTS COLLECTED:
+[ ] Signed Agreement (all pages initialed)
+[ ] Annexure A: Menu Authorization (signed)
+[ ] Annexure B: Bank Account Details + cancelled cheque
+[ ] Annexure C: GST Declaration (Option A / B)
+[ ] Annexure D: FSSAI License copy
+[ ] Annexure E: Identity documents (Aadhaar, PAN)
+[ ] Cafe photos and logo received
+
+PLATFORM SETUP:
+[ ] Cafe created in database (cafe ID: _______________)
+[ ] Menu items added to Platform
+[ ] Cafe owner account created (email: _______________)
+[ ] POS Dashboard access provided and tested
+[ ] Push notifications configured and tested
+[ ] WhatsApp notifications configured (if applicable)
+[ ] Order types configured: [ ] Delivery [ ] Table Order [ ] Takeaway
+[ ] Operating hours set in POS Dashboard
+[ ] Delivery radius/blocks configured
+[ ] Test order placed and verified
+
+POST-ONBOARDING:
+[ ] Cafe owner trained on POS Dashboard
+[ ] Cafe owner trained on Menu Organizer
+[ ] Payment settlement process explained
+[ ] Support contact shared
+[ ] Cafe listed and live on Platform
+[ ] First real order received and completed successfully
+
+Notes:
+___________________________________________________________________________
+___________________________________________________________________________
+___________________________________________________________________________
+___________________________________________________________________________
+
+
+================================================================================
+                         END OF AGREEMENT
+================================================================================
+
